@@ -39,6 +39,7 @@ SETTINGS = {
         {
             "en": "English",
             "fr": "Francais",
+            "de": "Deutsch",
         },
     ),
     "orientation": (
